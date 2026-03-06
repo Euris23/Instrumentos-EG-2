@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Symphony Rent | Alquiler de Instrumentos Musicales Premium</title>
+    <meta name="description"
+        content="Alquila instrumentos musicales de alta gamas como guitarras, baterías, teclados y saxofones para tus conciertos, estudio de grabación o eventos.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/1234567890?text=Hola,%20estoy%20interesado%20en%20alquilar%20un%20instrumento%20musical"
+        target="_blank" class="whatsapp-btn" aria-label="Contactar por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-music"></i>
+            <span>Euris EG</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#informacion">Información</a></li>
+            <li><a href="#galeria">Catálogo</a></li>
+            <li><a href="#contacto" class="btn-primary-small">Contactar</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="inicio" class="hero section-reveal">
+        <div class="hero-content">
+            <span class="badge">Calidad Premium</span>
+            <h1>El sonido perfecto,<br><span class="highlight">cuando lo necesites.</span></h1>
+            <p>Alquiler de instrumentos musicales de alta gama para profesionales, estudios y eventos. Da vida a tu
+                música sin realizar grandes inversiones.</p>
+            <div class="hero-actions">
+                <a href="#galeria" class="btn-primary">Ver Catálogo <i class="fas fa-arrow-right"></i></a>
+                <a href="#informacion" class="btn-secondary">Más Información</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="glow-orb"></div>
+            <!-- Dynamic abstract visual or leading image -->
+            <img src="assets/guitarra.png" alt="Guitarra Eléctrica Premium" class="hero-img floating-anim">
+        </div>
+    </header>
+
+    <!-- Information Section -->
+    <section id="informacion" class="info section-reveal">
+        <div class="section-title">
+            <h2>Por qué elegirnos</h2>
+            <p>Brindamos un servicio integral diseñado para músicos exigentes.</p>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-card tilt-effect">
+                <div class="feature-icon"><i class="fa-solid fa-guitar"></i></div>
+                <h3>Primeras Marcas</h3>
+                <p>Equipos revisados y calibrados de las mejores marcas a nivel mundial.</p>
+            </div>
+            <div class="feature-card tilt-effect">
+                <div class="feature-icon"><i class="fa-solid fa-truck-fast"></i></div>
+                <h3>Entrega a Domicilio</h3>
+                <p>Llevamos el instrumento directo a tu estudio, sala de ensayo o escenario.</p>
+            </div>
+            <div class="feature-card tilt-effect">
+                <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                <h3>Seguro Incluido</h3>
+                <p>Cuentas con cobertura por daños accidentales para tocar con total tranquilidad.</p>
+            </div>
+            <div class="feature-card tilt-effect">
+                <div class="feature-icon"><i class="fa-solid fa-calendar-check"></i></div>
+                <h3>Planes Flexibles</h3>
+                <p>Alquila por días, semanas o meses. Adaptamos el presupuesto a tus necesidades.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery / Catalog Section -->
+    <section id="galeria" class="gallery section-reveal">
+        <div class="section-title">
+            <h2>Nuestra Colección</h2>
+            <p>Explora algunos de los instrumentos más solicitados de nuestro inventario.</p>
+        </div>
+
+        <div class="gallery-grid">
+            <!-- Item 1 -->
+            <div class="gallery-item">
+                <div class="img-wrapper">
+                    <img src="assets/guitarra.png" alt="Guitarras Eléctricas">
+                    <div class="overlay">
+                        <button class="btn-rent" onclick="openWhatsApp('guitarras eléctricas')">Alquilar Ahora</button>
+                    </div>
+                </div>
+                <div class="item-info">
+                    <h3>Guitarras Eléctricas & Acústicas</h3>
+                    <p>Fender, Gibson, Taylor y más.</p>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="gallery-item">
+                <div class="img-wrapper">
+                    <img src="assets/bateria.png" alt="Baterías Acústicas">
+                    <div class="overlay">
+                        <button class="btn-rent" onclick="openWhatsApp('baterías acústicas')">Alquilar Ahora</button>
+                    </div>
+                </div>
+                <div class="item-info">
+                    <h3>Baterías Acústicas</h3>
+                    <p>Yamaha, Pearl, configuraciones profesionales.</p>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="gallery-item">
+                <div class="img-wrapper">
+                    <img src="assets/teclado.png" alt="Sintetizadores y Pianos">
+                    <div class="overlay">
+                        <button class="btn-rent" onclick="openWhatsApp('teclados y sintetizadores')">Alquilar
+                            Ahora</button>
+                    </div>
+                </div>
+                <div class="item-info">
+                    <h3>Pianos y Sintetizadores</h3>
+                    <p>Nord, Korg, Roland para el mejor sonido.</p>
+                </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="gallery-item">
+                <div class="img-wrapper">
+                    <img src="assets/saxofon.png" alt="Vientos y Metales">
+                    <div class="overlay">
+                        <button class="btn-rent" onclick="openWhatsApp('saxofones')">Alquilar Ahora</button>
+                    </div>
+                </div>
+                <div class="item-info">
+                    <h3>Vientos Clásicos</h3>
+                    <p>Saxofones Yamaha, trompetas y más instrumentos nobles.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section id="contacto" class="contact-cta section-reveal">
+        <div class="cta-box glass-panel">
+            <h2>¿Listo para empezar a tocar?</h2>
+            <p>Escríbenos por WhatsApp y un especialista te ayudará a encontrar el instrumento ideal para tus
+                necesidades hoy mismo.</p>
+            <a href="https://wa.me/1234567890?text=Hola!%20Deseo%20recibir%20asesoría%20para%20alquilar%20un%20instrumento."
+                target="_blank" class="btn-whatsapp-large">
+                <i class="fab fa-whatsapp"></i> Chatear con Asesor
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="branding">
+                <i class="fa-solid fa-music"></i>
+                <span>Euris Javier Garcia</span>
+            </div>
+            <p>&copy; 2026 EG. Todos los derechos reservados.</p>
+            <div class="socials">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-spotify"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
